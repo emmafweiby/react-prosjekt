@@ -6,6 +6,8 @@ Vi har mer eller mindre kjørt kommandoen for å opprette et nytt React-prosjekt
 
 Om du ønsker å bruke dette utgangspunktet kan du kjøre følgende kommando
 
+test
+
 ```bash
 # react
 npx degit github:bekk/prosjektutgangspunkt/react react-prosjekt
